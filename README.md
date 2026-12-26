@@ -8,6 +8,7 @@
     <img alt="Shell PowerShell" src="https://img.shields.io/badge/Shell-PowerShell-242122?style=for-the-badge&amp;labelColor=B81721">
   </p>
   <p><a href="sessionlog.ps1">Script</a> · <a href="#quick-start">Setup</a></p>
+  <p><strong>English</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a></p>
 </div>
 
 ## About the project
@@ -32,6 +33,10 @@ Help desk staff can use a single text file to compare a reported problem with th
 Open the UTF-8 report and verify its timestamp. A missing cmdlet or insufficient permissions can leave sections blank even if the script prints a success message. Check the file itself before sending it.
 
 **Share only through an approved support channel.** Review usernames, network addresses, software, mapped paths and Kerberos ticket details before sharing.
+
+## Contributors
+
+Exadious
 
 <div align="center">
 
